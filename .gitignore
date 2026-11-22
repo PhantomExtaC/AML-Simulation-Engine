@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Rust
+target/
+
+# CUDA
+cuda/hello
+*.out
+*.o
+*.ptx
+*.cubin
+*.fatbin
+
+# Generated data
+output/*
+datasets/*
+!output/.gitkeep
+!datasets/.gitkeep
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
